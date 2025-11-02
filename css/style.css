@@ -97,7 +97,7 @@ color: black;
 color: white;
 text-transform: capitalize;
 text-align: center;
-font-family: "Bree Serif", serif;
+font-family: "Orbitron", sans-serif;
 }
 
 #home p{
@@ -159,12 +159,61 @@ align-items: center;
     width: 100%;
     height: 100%;
 }
+
+/* contact section */
+#contact{
+position: relative;
+
+}
+
+#contact::before{
+position: absolute;
+background: url(../background/front-blue.jpg) no-repeat center center/cover;
+z-index: -1;
+    content: "";
+    opacity: 0.4;
+    width: 100%;
+    height: 100%;
+}
+
+#contact-box{
+display: flex;
+justify-content: center;
+align-items: center;
+padding-bottom: 34px;
+
+}
+
+#contact-box form{
+    width: 40%;
+}
+#contact-box label{
+    font-size: 1.3rem;
+    font-family: "Baloo Bhai 2", sans-serif;
+}
+
+#contact-box input,#contact-box textarea{
+width: 100%;
+padding: 0.5rem;
+border-radius: 9px;
+font-size: 1.3rem;
+}
+
+
+/* footer section */
+footer{
+    background-color: black;
+    color: white;
+    padding: 9px 20px;
+    font-family: "Baloo Bhai 2", sans-serif;
+}
+
 /* utility classes */
 
 .h-primary{
     font-size: 3.8rem;
     padding: 12px;
-    font-family: "Bree Serif", serif;
+    font-family: "Orbitron", sans-serif;
     text-transform: capitalize;
 }
 
@@ -175,13 +224,21 @@ align-items: center;
 }
 .btn{
     padding: 6px 20px;
-    border: 2px solid black;
-    background-color: #dbe1e3;
-    color: black;
+    background-color:black ;
+    border:2px solid #dbe1e3;
+    color: #dbe1e3;
+    box-shadow: 0 4px 16px #dbe1e3;
     margin: 17px;
     font-size: 1.5rem;
     border-radius: 10px;
     cursor: pointer;
+}
+.btn:hover{
+    transition: all 0.3s;
+     border: 2px solid black;
+    background-color: #dbe1e3;
+    color: black;
+    box-shadow: 0 4px 16px black;
 }
 
 .center{
